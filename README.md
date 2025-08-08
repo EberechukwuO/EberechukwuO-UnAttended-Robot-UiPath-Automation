@@ -16,7 +16,7 @@ choose Orchestrator Tenant Processes feed
 
 THE PROCESS OF ADDING PROCESSES TO ORCHESTRACTPR
 step
-Go to www,cloud.uipath.com
+Go to www.cloud.uipath.com
 go to Orchestrator > click on Tenant> click pn Packages >>> to see what you just push
 click on the 3 ... line to view status > currently is InActive
 Click on shared 
